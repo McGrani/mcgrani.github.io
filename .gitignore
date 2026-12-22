@@ -1,0 +1,5 @@
+# Drafts and interview notes stay on this PC, never in the public repo.
+drafts/
+
+# Raw recordings: only the compressed clips in media/ belong in the site.
+*.mkv
